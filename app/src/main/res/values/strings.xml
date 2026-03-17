@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Zoológico App</string>
+    <string name="list_title">Animales del Zoológico</string>
+    <string name="error_text">Ocurrió un error</string>
+    <string name="send_email">Solicitar información por correo</string>
+    <string name="animal_image">Imagen del animal</string>
+</resources>
